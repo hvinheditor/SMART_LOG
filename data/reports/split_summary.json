@@ -1,0 +1,32 @@
+{
+  "det_box_only": {
+    "train": 329,
+    "val": 69,
+    "test": 74,
+    "missing_other_class_imgs": 0
+  },
+  "det_label_only": {
+    "train": 87,
+    "val": 17,
+    "test": 15,
+    "missing_other_class_imgs": 0
+  },
+  "det_dataset": {
+    "train": 329,
+    "val": 69,
+    "test": 74,
+    "missing_other_class_imgs": 353
+  },
+  "ocr_dataset": {
+    "train": 1330,
+    "val": 287,
+    "test": 264
+  },
+  "packing_list": {
+    "train": 29678,
+    "val": 6440,
+    "test": 6386,
+    "clean": 1,
+    "exception_samples": 42503
+  }
+}

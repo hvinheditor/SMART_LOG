@@ -1,0 +1,7 @@
+path: C:\Users\huuvi\Downloads\smart log\data\datasets\det_box_only
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+- carton_box

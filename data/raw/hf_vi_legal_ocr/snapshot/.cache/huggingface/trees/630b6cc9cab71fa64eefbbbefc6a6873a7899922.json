@@ -1,0 +1,21 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 2461,
+   "blob_id": "1ef325f1b111266a6b26e0196871bd78baa8c2f3"
+  },
+  "README.md": {
+   "size": 2059,
+   "blob_id": "a6b91e7eb2954d5ae4e93a1078316dc8b4ab0508"
+  },
+  "labels.json": {
+   "size": 676151,
+   "blob_id": "373b59a8153cbb50d6b382b4ab4d4f3dd0ef1d3f"
+  },
+  "labels.txt": {
+   "size": 606576,
+   "blob_id": "7e004d849fd3c9c1fb40b9c855f823d8b859d33e"
+  }
+ }
+}

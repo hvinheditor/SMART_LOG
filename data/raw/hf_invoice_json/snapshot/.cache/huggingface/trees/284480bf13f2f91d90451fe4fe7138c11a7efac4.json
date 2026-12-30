@@ -1,0 +1,62 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 2461,
+   "blob_id": "1ef325f1b111266a6b26e0196871bd78baa8c2f3"
+  },
+  "OCR intell.png": {
+   "size": 2241420,
+   "blob_id": "0fcc6db1433b7c663d1ea0e2bbe2cbdab3744f70",
+   "lfs_sha256": "60f1882178067c827ec03664f4703e58ec2e1640908658b12acd3d9f168776bd",
+   "lfs_size": 2241420,
+   "xet_hash": "9ca1df69495aec2e39df7be541f743c697b30e425a4929efb782561621199eb3"
+  },
+  "README.md": {
+   "size": 4979,
+   "blob_id": "2701c83955acb3f9c9947e0b4781177aa93a6a33"
+  },
+  "data/test-00000-of-00001-e172b32d646b692e.parquet": {
+   "size": 78647417,
+   "blob_id": "b9d32ff358e197a10003d6e84b57962780ce0c64",
+   "lfs_sha256": "5abfbde12582df3e507ee44b4602e94b439a47f5ce41ab405fc15d015e3c2a98",
+   "lfs_size": 78647417,
+   "xet_hash": "3e2c7fb17066fe3efe164ccc71f2f307e7fe95b2eeb6bbf30cfa5abd1da4705d"
+  },
+  "data/train-00000-of-00003-93611522ca281ff5.parquet": {
+   "size": 209150869,
+   "blob_id": "11629457730261227499c63f21f022ac17254c03",
+   "lfs_sha256": "8cb20977a191fddf4f64ee63588b8eba6dbb41e4c7646d57df813614efccfc1f",
+   "lfs_size": 209150869,
+   "xet_hash": "aed89bbe928f665647742f1de605edd3575b84d1a175f217d9284b2907059630"
+  },
+  "data/train-00001-of-00003-3b49bb22305f0cc7.parquet": {
+   "size": 209305296,
+   "blob_id": "3dd5c9d9442e832c88f512224e1fe49fefe91d39",
+   "lfs_sha256": "841e4118ef2a679103966f05b19126c61102d985ef9f774bb5d413691e717e5a",
+   "lfs_size": 209305296,
+   "xet_hash": "728f7f3fa8020943d9a52d9e6cb5efffe1f39da7e22b04baecff95fe6f45e72b"
+  },
+  "data/train-00002-of-00003-5cc58cf7f485322c.parquet": {
+   "size": 209899843,
+   "blob_id": "17628376c4aab20d0c9a99b3aada0ecf964a6d22",
+   "lfs_sha256": "36f9bafe4d05d859186e85a998c1fd0dc13105ab4691ace70e2b3730f9a59502",
+   "lfs_size": 209899843,
+   "xet_hash": "1c7be183298446315435c7d6d261f74395b5ef9d2da6b9256773d734c5b77b5a"
+  },
+  "data/validation-00000-of-00001-96d61020659d0d91.parquet": {
+   "size": 81583555,
+   "blob_id": "4b36cb28eabf288ed3641d41aaa73e96d3e8e3aa",
+   "lfs_sha256": "83bfa3086815e137e5078d503824c8e03e9ec51fcfb8a1bb48d3feae6bdfc93f",
+   "lfs_size": 81583555,
+   "xet_hash": "280f58dafdd65d49cee8107cdb6ac8399620e346f1ea66a4cb3b2ff71e0e85c3"
+  },
+  "ocr.png": {
+   "size": 2241420,
+   "blob_id": "0fcc6db1433b7c663d1ea0e2bbe2cbdab3744f70",
+   "lfs_sha256": "60f1882178067c827ec03664f4703e58ec2e1640908658b12acd3d9f168776bd",
+   "lfs_size": 2241420,
+   "xet_hash": "9ca1df69495aec2e39df7be541f743c697b30e425a4929efb782561621199eb3"
+  }
+ }
+}

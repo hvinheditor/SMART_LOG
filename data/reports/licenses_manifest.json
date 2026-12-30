@@ -1,0 +1,104 @@
+{
+  "hf_vi_legal_ocr": {
+    "tier": "hf",
+    "group": "ocr",
+    "license": "MIT",
+    "repo_or_slug": "niits/vietnamese-legal-ocr"
+  },
+  "hf_sroie_text_rec": {
+    "tier": "hf",
+    "group": "ocr",
+    "license": "ICDAR-2019-SROIE",
+    "repo_or_slug": "priyank-m/SROIE_2019_text_recognition"
+  },
+  "hf_voxel_invoices": {
+    "tier": "hf",
+    "group": "packing_list",
+    "license": "Apache-2.0",
+    "repo_or_slug": "Voxel51/high-quality-invoice-images-for-ocr"
+  },
+  "hf_invoice_json": {
+    "tier": "hf",
+    "group": "packing_list",
+    "license": "CC-BY-SA-4.0",
+    "repo_or_slug": "GokulRajaR/invoice-ocr-json"
+  },
+  "hf_cord_v2": {
+    "tier": "hf",
+    "group": "packing_list",
+    "license": "CC-BY-4.0",
+    "repo_or_slug": "naver-clova-ix/cord-v2"
+  },
+  "hf_funsd": {
+    "tier": "hf",
+    "group": "packing_list",
+    "license": "FUNSD-Research",
+    "repo_or_slug": "nielsr/funsd"
+  },
+  "kg_cardboard_dc": {
+    "tier": "kaggle",
+    "group": "det",
+    "license": "DataClusterLabs-Research-Sample",
+    "repo_or_slug": "dataclusterlabs/cardboard-object-detection"
+  },
+  "kg_cardboard_yolov5": {
+    "tier": "kaggle",
+    "group": "det",
+    "license": "Kaggle-Public",
+    "repo_or_slug": "sakshi12345/cardboard-box-images-with-annotations-for-yolov5"
+  },
+  "kg_sroie_v2": {
+    "tier": "kaggle",
+    "group": "packing_list",
+    "license": "ICDAR-2019-SROIE",
+    "repo_or_slug": "urbikn/sroie-datasetv2"
+  },
+  "kg_mc_ocr_vi": {
+    "tier": "kaggle",
+    "group": "packing_list",
+    "license": "MC-OCR-2021-Research",
+    "repo_or_slug": "domixi1989/vietnamese-receipts-mc-ocr-2021"
+  },
+  "rf_packages_conveyor": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "spiderweb-labs/packages-on-conveyor"
+  },
+  "rf_cardboard_ps": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "ps-uqsf0/cardboard-box-detection-mxqjh-yhbtc"
+  },
+  "rf_cardboard_harshuu": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "harshuu/cardboard-box-detection-kh0qu"
+  },
+  "rf_shipping_label": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "johnson-tseng-o0zxe/shipping-label"
+  },
+  "rf_parcel_label": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "yashs-workspace-ziafr/parcel-label-detection-ceumg-uba3g"
+  },
+  "rf_label_hector": {
+    "tier": "roboflow",
+    "group": "det",
+    "license": "Roboflow-Universe-Public",
+    "repo_or_slug": "hector-yanez/shipping-label-detection-8a6g7"
+  },
+  "synthetic_sku": {
+    "tier": "synthetic",
+    "group": "det,ocr,packing_list",
+    "license": "Synthetic-Internal",
+    "repo_or_slug": "local_generator"
+  }
+}

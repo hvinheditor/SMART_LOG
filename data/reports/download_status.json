@@ -1,0 +1,128 @@
+{
+  "hf_vi_legal_ocr": {
+    "source_key": "hf_vi_legal_ocr",
+    "status": "SUCCESS",
+    "file_count": 11,
+    "size_mb": 1.229,
+    "reason": "Downloaded snapshot fallback for niits/vietnamese-legal-ocr"
+  },
+  "hf_sroie_text_rec": {
+    "source_key": "hf_sroie_text_rec",
+    "status": "SUCCESS",
+    "file_count": 2001,
+    "size_mb": 7.82,
+    "reason": "Streamed 2000 samples from priyank-m/SROIE_2019_text_recognition"
+  },
+  "hf_voxel_invoices": {
+    "source_key": "hf_voxel_invoices",
+    "status": "SUCCESS",
+    "file_count": 401,
+    "size_mb": 116.874,
+    "reason": "Streamed 400 samples from Voxel51/high-quality-invoice-images-for-ocr"
+  },
+  "hf_invoice_json": {
+    "source_key": "hf_invoice_json",
+    "status": "SUCCESS",
+    "file_count": 22,
+    "size_mb": 756.341,
+    "reason": "Downloaded snapshot fallback for GokulRajaR/invoice-ocr-json"
+  },
+  "hf_cord_v2": {
+    "source_key": "hf_cord_v2",
+    "status": "SUCCESS",
+    "file_count": 201,
+    "size_mb": 70.36,
+    "reason": "Streamed 200 samples from naver-clova-ix/cord-v2"
+  },
+  "hf_funsd": {
+    "source_key": "hf_funsd",
+    "status": "SUCCESS",
+    "file_count": 150,
+    "size_mb": 22.825,
+    "reason": "Streamed 149 samples from nielsr/funsd"
+  },
+  "kg_cardboard_dc": {
+    "source_key": "kg_cardboard_dc",
+    "status": "SUCCESS",
+    "file_count": 120,
+    "size_mb": 125.583,
+    "reason": "Downloaded via kagglehub to C:\\Users\\huuvi\\Downloads\\smart log\\data\\raw\\_kaggle_cache\\datasets\\dataclusterlabs\\cardboard-object-detection\\versions\\1"
+  },
+  "kg_cardboard_yolov5": {
+    "source_key": "kg_cardboard_yolov5",
+    "status": "SUCCESS",
+    "file_count": 1118,
+    "size_mb": 53.397,
+    "reason": "Downloaded via kagglehub to C:\\Users\\huuvi\\Downloads\\smart log\\data\\raw\\_kaggle_cache\\datasets\\sakshi12345\\cardboard-box-images-with-annotations-for-yolov5\\versions\\1"
+  },
+  "kg_barcodes_ocr": {
+    "source_key": "kg_barcodes_ocr",
+    "status": "SKIPPED_OPTIONAL_DISABLED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "enable_optional_barcode is false in YAML"
+  },
+  "kg_sroie_v2": {
+    "source_key": "kg_sroie_v2",
+    "status": "SUCCESS",
+    "file_count": 2925,
+    "size_mb": 969.375,
+    "reason": "Downloaded via kagglehub to C:\\Users\\huuvi\\Downloads\\smart log\\data\\raw\\_kaggle_cache\\datasets\\urbikn\\sroie-datasetv2\\versions\\4"
+  },
+  "kg_mc_ocr_vi": {
+    "source_key": "kg_mc_ocr_vi",
+    "status": "SUCCESS",
+    "file_count": 61340,
+    "size_mb": 2192.378,
+    "reason": "Downloaded via kagglehub to C:\\Users\\huuvi\\Downloads\\smart log\\data\\raw\\_kaggle_cache\\datasets\\domixi1989\\vietnamese-receipts-mc-ocr-2021\\versions\\17"
+  },
+  "rf_packages_conveyor": {
+    "source_key": "rf_packages_conveyor",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "rf_cardboard_ps": {
+    "source_key": "rf_cardboard_ps",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "rf_cardboard_harshuu": {
+    "source_key": "rf_cardboard_harshuu",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "rf_shipping_label": {
+    "source_key": "rf_shipping_label",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "rf_parcel_label": {
+    "source_key": "rf_parcel_label",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "rf_label_hector": {
+    "source_key": "rf_label_hector",
+    "status": "FAILED",
+    "file_count": 0,
+    "size_mb": 0.0,
+    "reason": "Roboflow download failed: {\"error\":{\"message\":\"This API key does not exist (or has been revoked).\",\"status\":401,\"type\":\"OAuthException\",\"hint\":\"You may retrieve your API key via the Roboflow Dashboard. Go to Account > Roboflow Keys to retrieve yours.\"}}"
+  },
+  "synthetic_sku": {
+    "source_key": "synthetic_sku",
+    "status": "SUCCESS",
+    "file_count": 482,
+    "size_mb": 1.893,
+    "reason": "Generated synthetic gap-filler (120 det, 200 ocr, 40 packing_list)"
+  }
+}

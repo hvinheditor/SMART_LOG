@@ -1,0 +1,8 @@
+{
+  "source_key": "hf_invoice_json",
+  "status": "SUCCESS",
+  "timestamp": "2026-12-26T18:49:20.194832+00:00",
+  "file_count": 22,
+  "size_mb": 756.341,
+  "fallback": "snapshot_download"
+}

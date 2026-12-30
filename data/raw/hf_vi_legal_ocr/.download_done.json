@@ -1,0 +1,8 @@
+{
+  "source_key": "hf_vi_legal_ocr",
+  "status": "SUCCESS",
+  "timestamp": "2026-12-26T16:43:16.673258+00:00",
+  "file_count": 11,
+  "size_mb": 1.229,
+  "fallback": "snapshot_download"
+}

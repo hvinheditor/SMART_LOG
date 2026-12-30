@@ -1,0 +1,3312 @@
+{
+  "train": [
+    {
+      "id": "kg_cardboard_yolov5_000000",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_0",
+      "md5": "1e59f2c83ac4c14694db7f18a3a82fdc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000001",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_1",
+      "md5": "c03077fa9f13774712491325c6bb422e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000002",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_2",
+      "md5": "2247a45bf1644da80fb0f250f06fb54b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000003",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_3",
+      "md5": "18792b458696a3e3163c782df8dd708b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000006",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_6",
+      "md5": "13adb21a5a0efe0cac0c57c36bcb6358"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000007",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_7",
+      "md5": "9f3877fbf28a5690887447054b38a9a1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000012",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_12",
+      "md5": "521f64a08d578db3c00f9a3f3dd3f97d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000013",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_13",
+      "md5": "e271215853969132dc5e3e8106597062"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000014",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_14",
+      "md5": "c871aef3c8093735456d40fc2e3ae1eb"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000015",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_15",
+      "md5": "66d5bf1540d44a4f7fefe99aa29e7d61"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000016",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_16",
+      "md5": "4023c86c02ef0b925d8568342d6abf17"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000018",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_18",
+      "md5": "17c9801291ecc943796afabf88e8de23"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000021",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_21",
+      "md5": "c79076cee4bdb2a9d050718295b50587"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000023",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_23",
+      "md5": "d6826e7b5dbbc2e31e43d5289503a557"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000024",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_24",
+      "md5": "b79194877243bc051c0ea81ae320a350"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000025",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_25",
+      "md5": "aad79c3e66c3cbd88b8a0bde0a231512"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000026",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_26",
+      "md5": "bbdd9a8f5a948375d8eaa51567b12fc5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000029",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_29",
+      "md5": "66abc07cff491d9bb4d119cbe1b4a5a0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000030",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_30",
+      "md5": "ea2ffb8053b92c9110aba6ff7c667bdd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000031",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "b03196777e1984232d164bc23b1b7726"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000032",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_32",
+      "md5": "ca007dbae768c0c453753f1751108424"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000033",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_33",
+      "md5": "4b300b20077ec9dac16c98fe6ca05c8b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000034",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_34",
+      "md5": "ca77514955d5e2461c2dbd435ed1511b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000035",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_35",
+      "md5": "8f633255240c87854f7a316f11425c56"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000036",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_38",
+      "md5": "cea947c1033a60fb5135f80e0c67b9e7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000037",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_38",
+      "md5": "4d4abd9ad8462796f9d72f0bdda32582"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000038",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_38",
+      "md5": "48bd58b9f9447b6926d9fef9928b832e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000039",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_41",
+      "md5": "1fbc534d22abdbdbd10b01d776b2a9ff"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000040",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_41",
+      "md5": "d10677dd6f0b190b906be856f48b0d84"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000041",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_41",
+      "md5": "e9fa2d687e12928bc6f856d4351639fe"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000042",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_42",
+      "md5": "2f7f90b8f72cbeb77a289043eecfcd8d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000048",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_44",
+      "md5": "a5ee2d5357c84cae424de5c737d9931f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000054",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "4e36dbc14e6fdcf7dbb2af604443839d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000055",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "548fa606db49603d114cd74144f10b07"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000056",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "1469e6057c85f384e45cdf31055caea9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000057",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_51",
+      "md5": "1754fc7eb6d570284ac9c45135df38cf"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000058",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_51",
+      "md5": "1854beaec920a0aada33b044de91ec6a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000059",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_51",
+      "md5": "c97df764b4bf63358e48a58b72ef88a7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000063",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_54",
+      "md5": "c5cf834f57b1da40e30d1ad9cc268547"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000064",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_54",
+      "md5": "85c8cb1590a93d6733ad24c0ca03eb64"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000072",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_57",
+      "md5": "7591b0cf16aae8b84c7cc9a3a06c663a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000075",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_59",
+      "md5": "5b1822af3054e512d5c70b578360beca"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000077",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_59",
+      "md5": "1fd0c59635e5031833a071299cd12473"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000078",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "c8ae05cec44261e4e01a63c70a1a72f1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000079",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "0a1feebba6118001fabbc580255ce65e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000080",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "0e00ec590452aa762a58c8ed875ceeae"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000084",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_64",
+      "md5": "a705b6186340794ecfd27877283783e8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000085",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_64",
+      "md5": "1d7c3e2a8092791efa041798683dfb01"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000087",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_65",
+      "md5": "41f075f7a0a753dc79d7935153bcd484"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000096",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_74",
+      "md5": "b9748fd2f3c94bffaa5bfb0707435347"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000097",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_74",
+      "md5": "1236a813f15660ca74ed3881eece322f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000098",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_74",
+      "md5": "60da41c6506f2805b500ea9eccb33865"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000099",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_76",
+      "md5": "20ee915c8f8cda7a4ef83a081bb40bba"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000100",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_76",
+      "md5": "a2838a2150ba7cfbd959d88eca2b6566"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000102",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "80ba3c4f1c4b7577f4128244849181ce"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000103",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "31985eea4c2d7742a7bc3cd1e0ba6c72"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000105",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_79",
+      "md5": "e92bfc71894fa4384eb5009b4ebaf563"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000108",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_80",
+      "md5": "b62ab7af3bcca22663a740acae619282"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000111",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_82",
+      "md5": "d4b57e691839e4a9adbfec30f7ca1ede"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000112",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_82",
+      "md5": "4cbe3b1a88048dd517168b10f5261bbc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000114",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_83",
+      "md5": "2f7f75cc51b923b43a8a5b38e0049fa0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000117",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "d172f76115d3311eb654d4d31ba1bbc6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000118",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "e795ce845bad9de4da4653777a8cf800"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000119",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "cad6ea0261293aee784ae81af66b0ac2"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000120",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_88",
+      "md5": "cdcc8f8e7902cdf601f6eaa5353a81c8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000121",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_88",
+      "md5": "6b2f7beb6bb49c94fea403de76a6fa23"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000123",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_90",
+      "md5": "674dd1d50de45237e8ec601bfc443373"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000124",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_90",
+      "md5": "0a7936c16ebe3885178a2f6bba2359f0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000129",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_96",
+      "md5": "11df16ff5f86c240bc31f52cfec37431"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000130",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_96",
+      "md5": "d403ee63a8d44f0d4353446c8dd7cb37"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000131",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_96",
+      "md5": "87e359348a9eaade6a7519c946bde1aa"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000132",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "d00b50803429c627d675fe0847157537"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000133",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "f1fc981a88898de8a3702da95a946ab3"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000134",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_31",
+      "md5": "a89218f17247647ffcc425294ef550f4"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000135",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_101",
+      "md5": "da0fcc67d6c74c2bc1a076fc9c465f6d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000136",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_101",
+      "md5": "b08edbddee0b3e58e53bea182b354a8b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000141",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_103",
+      "md5": "909659280f63fd4137a042d02caad99f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000153",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_107",
+      "md5": "276aad7bc4fdf87a9cf55764c2df934c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000156",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_110",
+      "md5": "42efa5c24c37a97d087cd9c2a9c127ff"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000157",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_110",
+      "md5": "594e156d3ef253fd75e36d4eaa310c4f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000158",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_110",
+      "md5": "922b1ace942d4c50945cb0b7bcdf3264"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000165",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_116",
+      "md5": "70b3db8738c5bf879a7fa27273af517f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000168",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_118",
+      "md5": "4d704e991e138f5f3aef5c6d7f966da1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000169",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_118",
+      "md5": "6d9548228f9337799695a2b0ad16df9f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000171",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_119",
+      "md5": "af9d1452d9dadcc65badcb70b06d33b6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000174",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_121",
+      "md5": "239a8c9829ef28e04cecb3157a628492"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000175",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_121",
+      "md5": "2dacd011381b9ef82480a37454775212"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000177",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_122",
+      "md5": "39b623ef12fb2a6e2ac0c40c80a15e35"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000186",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_127",
+      "md5": "d20e8515b89a885f99bcd5cdb710f003"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000192",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_130",
+      "md5": "64dfb2ed98e08a8f32cd49c10ea809be"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000198",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_132",
+      "md5": "9c63e433ef7962c7fc4fdac46d1407c0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000210",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "db2bfc4be3f57e6a03ea169a065274c7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000211",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "d16e66430ee8b535c8e0fd369e6ad4db"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000212",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_48",
+      "md5": "745ef20fddaccee4070b5f1261aabc5b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000216",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_140",
+      "md5": "a983d6fc6462e4a0c04490b9677f6fbd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000219",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_141",
+      "md5": "359b633d848d6037320efee2cac42015"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000222",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_142",
+      "md5": "23efc938e44856b0ce67f921603f7bcf"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000228",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_145",
+      "md5": "28047f9832fde55497239f2a2502045c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000229",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_145",
+      "md5": "ec116808b260b4fb0b2e37533f8f819f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000231",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_146",
+      "md5": "61ecaa1270b650dede7c0ee4eb6d5c59"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000237",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_151",
+      "md5": "88b75ac99dae29f8a44f816d00d64864"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000238",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_151",
+      "md5": "fe5ec64e6303732b456d0ffe2f2a2d6d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000240",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_154",
+      "md5": "af27685d4d21514dbffbe34e76e90e9e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000241",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_154",
+      "md5": "9ca38979fdca9a00f438df8fdae4c9f5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000242",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_154",
+      "md5": "191b442a25f7538086e844538d70974e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000243",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_156",
+      "md5": "72d1f74ac9c7c65e07fd68649ac7c03d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000244",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_156",
+      "md5": "bf983e1c563c2585736eabe36c467a10"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000249",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_159",
+      "md5": "3c811225b71324423307a103935dc4fd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000250",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_159",
+      "md5": "87e762215ba47d94f1b6b52cebce8ecc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000251",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_159",
+      "md5": "6a6d19b2d5930ed8ceea324c43195b3a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000259",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_166",
+      "md5": "2aad7a33242f5de489b87b1cb816fde5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000260",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_166",
+      "md5": "953dc3df39231c720166d8abeaa33028"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000261",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_169",
+      "md5": "ce209bce1629be9a1f30bbd47441c620"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000262",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_169",
+      "md5": "6ee1e0d64774df853dc4e6dcdfd60daf"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000263",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_169",
+      "md5": "01920bc409ff277f05c6e43b5ace8311"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000264",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_170",
+      "md5": "bb45c7a3046e12df8b5b5bfd6bb03303"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000267",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_171",
+      "md5": "c0448a83cd82ad5c20da08a553b4db4e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000276",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_174",
+      "md5": "276546773a1e5126cda1a8a9124dbcbc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000279",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_175",
+      "md5": "a2c1f3a3b5d0db160304f8caf202f192"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000282",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_176",
+      "md5": "90b20715567b0ae8f43eb4282ecf1c0b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000285",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_178",
+      "md5": "e93a5eacddbe6f84578b3044f3081b70"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000287",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_178",
+      "md5": "d6a12c121ec702631daf246b0eeb26de"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000288",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_180",
+      "md5": "3bee46860dedfacf3dbaa47035c837cb"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000290",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_180",
+      "md5": "07ec9e7f6d24688a6af632dcc5c53915"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000291",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_181",
+      "md5": "00660a2de55cae46f2a3fa190d2f0ef5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000294",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_183",
+      "md5": "a9ab3622bbcb618918a97b8c11c24356"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000295",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_183",
+      "md5": "0a5198c9cb5dd406652a3399a004deee"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000297",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_185",
+      "md5": "f72ddf313d87f8672c3a51c14df92cd0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000298",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_185",
+      "md5": "888f8f6a882f7949afb3f0b7274a0216"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000306",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_25",
+      "md5": "aaf78cff07afbcf42ea03d7950a8a338"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000309",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_193",
+      "md5": "969aacbac07007a679e31d9c180c100e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000310",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_193",
+      "md5": "56b75404267bc71eb1bb44d9ed5e13c0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000311",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_193",
+      "md5": "84a618a7d434553d0213177d95f9691f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000321",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_199",
+      "md5": "29a4c1c76ba6080184f2d9d9275a0f4e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000322",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_199",
+      "md5": "c6a5033e8eaf5dcd1b484f590f2c9361"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000323",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_199",
+      "md5": "b13bdbef66ce35f6dcd2edd1e8d69fa2"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000324",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_200",
+      "md5": "f550f7287782bcb719cf7eb5008604b2"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000327",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_202",
+      "md5": "c7e4ea12177b48f3686a422f9209e0f7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000329",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_202",
+      "md5": "b0a2a34139f0ae345d657c50bfc78516"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000333",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_206",
+      "md5": "e9303bebbb225797250d2250d8abf39a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000334",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_206",
+      "md5": "6a225542adc388bfd2559ec3ab592a2e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000335",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_206",
+      "md5": "60407adb069c9bff2288d8e1b03a9c87"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000336",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_208",
+      "md5": "ae9301a9646f163a0e6747fbeac9bf7f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000337",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_208",
+      "md5": "2f9a8505140478615ca25571c40fb072"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000339",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_211",
+      "md5": "5d3e81cbda71eb6ff86feaef3645cc72"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000340",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_211",
+      "md5": "f78c83f79eaa8576407a2ba9ad6a5308"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000341",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_211",
+      "md5": "694ac883c0b031d2739193fcb7c0cc2c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000342",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_214",
+      "md5": "702d1e4a3a63a77726dc56d053f1a08d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000343",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_214",
+      "md5": "e2163209a81263a162a3e2fa57420d7c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000344",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_214",
+      "md5": "8193c076674a69ddd1524a75bf12731f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000345",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_217",
+      "md5": "49d7f3c9639549731be14cd4ff6e20fe"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000346",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_217",
+      "md5": "b0cf74dcf48c754c3ba501a318e3c9e5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000347",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_217",
+      "md5": "2ef8c455ce2151f9883e3fc943451be7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000354",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_219",
+      "md5": "4482134178bd474456727ac58f5fbaab"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000369",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_65",
+      "md5": "e0dd50705b3c941b7aeba116353edc85"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000372",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_232",
+      "md5": "0e0ffdc473977b7bea83f9cbef9a3bd5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000373",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_232",
+      "md5": "13d64e4f01cd2d1276628e094f4793d3"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000374",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_232",
+      "md5": "6d2580da130d36b29d88855984469bd1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000378",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_236",
+      "md5": "6776080c1196d42c0acb664e24c3ee48"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000379",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_236",
+      "md5": "d8c1143e6cc74ff1b03714fa906fc220"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000380",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_236",
+      "md5": "463e730c310ebde6218d5633f73335a9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000384",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_239",
+      "md5": "36b9a80d931b98b40c79286b1f88569d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000387",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_242",
+      "md5": "6d968218be2134db3cf777d7b3dfd8b9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000388",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_242",
+      "md5": "555322b943d4eead83df8d16d7918126"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000389",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_242",
+      "md5": "dfe37890be2ed7e63bf3fefb17ba1b93"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000390",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_245",
+      "md5": "e3ddd43c30f2d4fbd1d242d8452218ae"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000391",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_245",
+      "md5": "f605e5fd31fcef892d88766c680983bc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000392",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_245",
+      "md5": "9703e1bfbc1a6e454479b9b495ddc652"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000393",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_247",
+      "md5": "f62681d0706efd074f966ddae924a2d0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000395",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_247",
+      "md5": "a4780695b64f421b55e71ce4d70da397"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000408",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_255",
+      "md5": "ab4c59b8279fb1f0ebd8d32a3d72188e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000410",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_255",
+      "md5": "66c783d85b97864a11de0880723d02eb"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000411",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_257",
+      "md5": "d1a341d17af15cb5056702e798681570"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000412",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_257",
+      "md5": "947351f6e6706510852911376f150851"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000414",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_260",
+      "md5": "f8134c1f7b5ce7f984c24dda9eedd1f2"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000415",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_260",
+      "md5": "0ac9905584710869d8cff19d6334aca5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000416",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_260",
+      "md5": "9dfe1259f62c880b5b207a6caa6fc82f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000417",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_263",
+      "md5": "10ec3197490f96defbbcf78919f60c76"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000418",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_263",
+      "md5": "03940250c574330a7f135b70cf189f66"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000419",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_263",
+      "md5": "44635873d4231399304fbddef36d1547"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000420",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_265",
+      "md5": "37372ea5caa7804019b429af1df6ed9e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000421",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_265",
+      "md5": "b7d4fda6a00682f16f50a4d8d17507f7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000423",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_268",
+      "md5": "7035a3346b4d6b5e615cdfae55851aa8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000424",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_268",
+      "md5": "a957e12c72f213e94444736d013a42be"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000425",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_268",
+      "md5": "129a4f044e1b2f822ea3803cf3445416"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000426",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_270",
+      "md5": "e498e3467025480efea8acf9e3f75271"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000427",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_270",
+      "md5": "40fe08dfa75ed5a1c922ec0a423de4e6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000429",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_272",
+      "md5": "e087b5dc7c9feb21ac3403980fdfd5c7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000431",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_272",
+      "md5": "65760e7fb8b8d05713d5424761ec7f86"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000435",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_275",
+      "md5": "7e3097828a53bab5883d39140287e50b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000438",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_277",
+      "md5": "0df370d935c4f76657efc820ce67c211"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000439",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_277",
+      "md5": "59e149865e8fa4aa22b0977c36c82a26"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000441",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_279",
+      "md5": "6e3f3a9997d7974e8c4ba4d31f81ba02"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000442",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_279",
+      "md5": "6a4b4e077a2cae86e560d6f2be8d49b1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000447",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_282",
+      "md5": "ecda1efad4fddce599cefa1701f259cd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000449",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_282",
+      "md5": "0550fe34dfa090ed06c81e433a0e364f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000450",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_284",
+      "md5": "975bbbe8655975c3b0e77e0cfc64dd3b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000451",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_284",
+      "md5": "c3c2d003ada6f5b3a3e1714ba7483acf"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000453",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_285",
+      "md5": "15778659e7f0010ecdd2a7124c65472c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000465",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_293",
+      "md5": "81290e8d2b3fac6d33c625df89c73da6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000467",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_293",
+      "md5": "76bec616e363b0bc138c648381530a29"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000474",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_298",
+      "md5": "99a60f05aade9043e3ee46d24accb97f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000475",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_298",
+      "md5": "6f0526457de97bce293eb262fbf9e564"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000477",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_299",
+      "md5": "793efe958fae860c1f62b27b51d566fe"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000480",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_301",
+      "md5": "210a9c5b98c9de3d430e2af1090fd360"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000482",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_301",
+      "md5": "4e5c47a7916b97b33df88a431837d394"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000483",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_303",
+      "md5": "50ee0df046b53d9a1a1b60557a8361b8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000484",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_303",
+      "md5": "882c8305ab394632a19d0a2ac44c1f7e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000489",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_308",
+      "md5": "9203a57add3d615615a5600d6bb6b14a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000490",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_308",
+      "md5": "eed08f921a223669ae20400dbf72c218"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000491",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_308",
+      "md5": "7cd47ef56639b9cc38ac2ed7b362df0e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000492",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_311",
+      "md5": "76b6777f1252520d5bd76641361899c7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000493",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_311",
+      "md5": "3d97b25916e0be0ee84bd135b281fca5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000494",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_311",
+      "md5": "3f55f88c9527f8b88594d408090a3d20"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000495",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_313",
+      "md5": "7d35013068ab8333561e2a9b51190d06"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000497",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_313",
+      "md5": "65fa79b841aa09c017fee9ae02dd6125"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000498",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_315",
+      "md5": "6ff81cd51c764fb634d55d2b9ce8dc0a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000499",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_315",
+      "md5": "31e77591f5e344fe882b28a347ebfbd6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000501",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_317",
+      "md5": "a721b686da4d796743322ead948ea3ea"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000502",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_317",
+      "md5": "cd62295cf1e59bba0fa9349ffbefdeb7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000504",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_318",
+      "md5": "8468981921a64c0e54b3018519fb7fa6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000507",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_319",
+      "md5": "bff081d7dec81c6566e18041ef1fd3f3"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000510",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_322",
+      "md5": "5c930fddbf1fb5375a1b9887bd2115b8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000511",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_322",
+      "md5": "ceb7d468d18feec0404af22540e5a218"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000512",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_322",
+      "md5": "35b63bb90e6e8f3b097cf758c088bd00"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000516",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_325",
+      "md5": "74605b6e889160b80a184e4eaaf5fa19"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000517",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_325",
+      "md5": "d88822fe006722d74bf0bfba4afe733c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000519",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_327",
+      "md5": "6841e9212e612c6a08eba3b8969a7ffc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000520",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_327",
+      "md5": "38728437fbd5b3dd1fa604445f23b880"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000525",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_329",
+      "md5": "41ec80ec70d03b46bfff388ccb5ddd72"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000528",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_331",
+      "md5": "3c9494501eccbe355bd5bf7f3d7a1736"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000529",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_331",
+      "md5": "763f289b326ab65ba162f68453438b39"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000543",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_340",
+      "md5": "d758ed60323095d3ee1686fbc38cfca3"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000544",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_341",
+      "md5": "890962fb47da34363b26ad8323ce2e59"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000545",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_342",
+      "md5": "38681acd47ba3109113bfc81947c027c"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000546",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_343",
+      "md5": "e6df58c9eb6e8648ffbe71728239cc11"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000547",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_344",
+      "md5": "07fcb382f6b9e5bb6ee5bad26d71bf96"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000551",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_346",
+      "md5": "bbb02456ad0a3d06f8238fa850d57d7e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000552",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_347",
+      "md5": "6cf25a6d56505a128f3c731fc3e34fa0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000554",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_349",
+      "md5": "799a39297c0c3e8e1f55fdc107573875"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000555",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_350",
+      "md5": "7fe3d2d60e1bbf3fe1fb299c694487d5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000556",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_351",
+      "md5": "9e1e65b017078977cdfebc6fdcb6c2ea"
+    },
+    {
+      "id": "synthetic_sku_000001",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_354",
+      "md5": "bb0efa4dee208ebb6186402a41e853ae"
+    },
+    {
+      "id": "synthetic_sku_000002",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_355",
+      "md5": "c42534302dcfb539a2f6b87644a25dca"
+    },
+    {
+      "id": "synthetic_sku_000005",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_358",
+      "md5": "c0bfadf264d629c192f3206b9b39aef0"
+    },
+    {
+      "id": "synthetic_sku_000006",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_359",
+      "md5": "b41c3d197b3d017b0fe0c43ac7a16591"
+    },
+    {
+      "id": "synthetic_sku_000007",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_360",
+      "md5": "dac88412b2345e23ffe41ea7d4e8fd64"
+    },
+    {
+      "id": "synthetic_sku_000010",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_363",
+      "md5": "dee112d9dcebf24ead1ec97348295c94"
+    },
+    {
+      "id": "synthetic_sku_000011",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_364",
+      "md5": "d1fef8e7d39a4f9f2ac191403295df9a"
+    },
+    {
+      "id": "synthetic_sku_000012",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_365",
+      "md5": "1c0c33f6df05972ef7eba14aa580aabf"
+    },
+    {
+      "id": "synthetic_sku_000013",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_366",
+      "md5": "447f1c4645d78d74699445bbe965307b"
+    },
+    {
+      "id": "synthetic_sku_000014",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_367",
+      "md5": "aa741665faa0907eb7e173062822312f"
+    },
+    {
+      "id": "synthetic_sku_000016",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_369",
+      "md5": "20ac836f1e270960bc1159b643295e6b"
+    },
+    {
+      "id": "synthetic_sku_000019",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_372",
+      "md5": "c1183c684c162f273d707b46e01cbe61"
+    },
+    {
+      "id": "synthetic_sku_000021",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_374",
+      "md5": "be541635d32f22a572aa784dd1685a1c"
+    },
+    {
+      "id": "synthetic_sku_000022",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_375",
+      "md5": "85e2fa143293568368832fb0c29480c3"
+    },
+    {
+      "id": "synthetic_sku_000023",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_376",
+      "md5": "19004dc44dd68e98a0bf0ddfd2c67df6"
+    },
+    {
+      "id": "synthetic_sku_000024",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_377",
+      "md5": "3132510d2ac3f854479fa368c4adde9a"
+    },
+    {
+      "id": "synthetic_sku_000025",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_378",
+      "md5": "723be87e9cc53ecae5b026f5ea86a520"
+    },
+    {
+      "id": "synthetic_sku_000026",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_379",
+      "md5": "6d22c5fffc1d22e2c81d8c0be4316ea0"
+    },
+    {
+      "id": "synthetic_sku_000027",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_380",
+      "md5": "1f4cb8ec8a6f0041b7655e8add36259e"
+    },
+    {
+      "id": "synthetic_sku_000028",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_381",
+      "md5": "ff5a75310ae1b72de0e9fdaed1b47130"
+    },
+    {
+      "id": "synthetic_sku_000029",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_382",
+      "md5": "5ad714b07ef18918fbb37483630d7dd4"
+    },
+    {
+      "id": "synthetic_sku_000030",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_355",
+      "md5": "c6a603893fc46a757118042ef26beeb9"
+    },
+    {
+      "id": "synthetic_sku_000036",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_389",
+      "md5": "f9e01e60c772ecf766a21926991e9dd4"
+    },
+    {
+      "id": "synthetic_sku_000037",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_390",
+      "md5": "b508f366f95b80385a8a5c8489c0e87d"
+    },
+    {
+      "id": "synthetic_sku_000038",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_391",
+      "md5": "9d0d405e4263aa112a1c542ea4ea3ab3"
+    },
+    {
+      "id": "synthetic_sku_000041",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_394",
+      "md5": "1947ef59ad635a8eac9a4b7aebd7aab4"
+    },
+    {
+      "id": "synthetic_sku_000042",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_395",
+      "md5": "88a718ece4660930c8386fcabb610b20"
+    },
+    {
+      "id": "synthetic_sku_000044",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_397",
+      "md5": "abba6ac9b209c7fb76e00d0991fbe114"
+    },
+    {
+      "id": "synthetic_sku_000046",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_399",
+      "md5": "c98850593ba0e2bfc6f68dff33759dff"
+    },
+    {
+      "id": "synthetic_sku_000047",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_400",
+      "md5": "4f778aa31de2105b81cdce84e75e2c08"
+    },
+    {
+      "id": "synthetic_sku_000048",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_401",
+      "md5": "ebb82fa7f5a7143b1c3132c1558528aa"
+    },
+    {
+      "id": "synthetic_sku_000049",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_402",
+      "md5": "f1cbeb0c018c78bb45aea64a2f47025b"
+    },
+    {
+      "id": "synthetic_sku_000050",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_403",
+      "md5": "e2d92d83e355d15d85ee01c079164b06"
+    },
+    {
+      "id": "synthetic_sku_000051",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_404",
+      "md5": "c39b599dd83974599cfc3c7756c8a06a"
+    },
+    {
+      "id": "synthetic_sku_000052",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_405",
+      "md5": "28d32d14e24558decfaa749d4388f626"
+    },
+    {
+      "id": "synthetic_sku_000053",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_406",
+      "md5": "350a58c42ef6d3dc2a2fc9020dbef32a"
+    },
+    {
+      "id": "synthetic_sku_000054",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_407",
+      "md5": "19770cf10d879b5baa41410b3a93fcd6"
+    },
+    {
+      "id": "synthetic_sku_000055",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_408",
+      "md5": "2c553de0da7ae68fb017eea810034d0a"
+    },
+    {
+      "id": "synthetic_sku_000056",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_409",
+      "md5": "561f3201a737ea5343c2aa3474beea2f"
+    },
+    {
+      "id": "synthetic_sku_000057",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_410",
+      "md5": "df5da6948bfdb239b73e98d9c1bb74ab"
+    },
+    {
+      "id": "synthetic_sku_000060",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_394",
+      "md5": "d3efa853266b422261f0c21858f22b7a"
+    },
+    {
+      "id": "synthetic_sku_000061",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_414",
+      "md5": "5f11df0124f4f433618584d6dc93a6e5"
+    },
+    {
+      "id": "synthetic_sku_000063",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_416",
+      "md5": "5015e94d12565517967ff4c637c90762"
+    },
+    {
+      "id": "synthetic_sku_000064",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_417",
+      "md5": "d4c308e7e1ada47b22626013a9a54c4b"
+    },
+    {
+      "id": "synthetic_sku_000065",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_418",
+      "md5": "64fadafce00bbec275508e838c9e1a0a"
+    },
+    {
+      "id": "synthetic_sku_000067",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_420",
+      "md5": "ccde8da49fc02dcee3711d39a9bb7a31"
+    },
+    {
+      "id": "synthetic_sku_000068",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_421",
+      "md5": "28f9ef14d43e3587389f96a5e5a0b9bc"
+    },
+    {
+      "id": "synthetic_sku_000070",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_423",
+      "md5": "c2a09179e3747f45f4076b16ec420e90"
+    },
+    {
+      "id": "synthetic_sku_000071",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_424",
+      "md5": "ff7958861db7624ead110d5bbbb07ddb"
+    },
+    {
+      "id": "synthetic_sku_000072",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_425",
+      "md5": "5346e1da70f7b73872891f76cbc76dc2"
+    },
+    {
+      "id": "synthetic_sku_000073",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_426",
+      "md5": "43bd67df4cae784401dadc076d59c15c"
+    },
+    {
+      "id": "synthetic_sku_000075",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_428",
+      "md5": "5ee19b6949dafa3b450dc9ea2405688d"
+    },
+    {
+      "id": "synthetic_sku_000076",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_429",
+      "md5": "2d7a026fbdcc4e2733b65a758b1fe0be"
+    },
+    {
+      "id": "synthetic_sku_000077",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_430",
+      "md5": "36c497cb1936dd31857d3ec82a18be75"
+    },
+    {
+      "id": "synthetic_sku_000079",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_432",
+      "md5": "b49d1c37d0435479c5e9da42ca24855e"
+    },
+    {
+      "id": "synthetic_sku_000080",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_433",
+      "md5": "6fdc4031082bd66b0a2f62f81c0bac07"
+    },
+    {
+      "id": "synthetic_sku_000082",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_435",
+      "md5": "34dac2a5e6cec8b09f73f497d3795da7"
+    },
+    {
+      "id": "synthetic_sku_000083",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_436",
+      "md5": "f30e73a913701d8b721bbff2fa720523"
+    },
+    {
+      "id": "synthetic_sku_000086",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_439",
+      "md5": "1bcfbd11e8f7f50123b420fd1c14f915"
+    },
+    {
+      "id": "synthetic_sku_000087",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_440",
+      "md5": "ec3c588b642339829197949925750208"
+    },
+    {
+      "id": "synthetic_sku_000088",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_441",
+      "md5": "b9056d64734e6329f5a058a3b5ec7b5f"
+    },
+    {
+      "id": "synthetic_sku_000089",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_442",
+      "md5": "a62bbb8cf04e403306665c49a45582e8"
+    },
+    {
+      "id": "synthetic_sku_000090",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_443",
+      "md5": "1dd7dc47dc0be1a7e774055f996100e1"
+    },
+    {
+      "id": "synthetic_sku_000092",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_445",
+      "md5": "1a2332732686d4d5dea9d944860b9635"
+    },
+    {
+      "id": "synthetic_sku_000094",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_447",
+      "md5": "c583e6d1c7461d26297cd1cb571b010a"
+    },
+    {
+      "id": "synthetic_sku_000095",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_448",
+      "md5": "83f19ba868809165ee2f79fed0d8be36"
+    },
+    {
+      "id": "synthetic_sku_000096",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_432",
+      "md5": "a77fad2987c834a5cd4baf9a5d9207cc"
+    },
+    {
+      "id": "synthetic_sku_000097",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_450",
+      "md5": "dadbee401fa565a738a0da21cbfb21b1"
+    },
+    {
+      "id": "synthetic_sku_000098",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_451",
+      "md5": "282a8a6eaf4c5fdf26545fcd9b47203a"
+    },
+    {
+      "id": "synthetic_sku_000099",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_452",
+      "md5": "0a5d95e2f86bbdadd690e22ed750c842"
+    },
+    {
+      "id": "synthetic_sku_000101",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_453",
+      "md5": "3c12538c49900ed1ed4692fc5f8cfde9"
+    },
+    {
+      "id": "synthetic_sku_000102",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_454",
+      "md5": "1cce052999b0eac6a7bb1b3c74d64c46"
+    },
+    {
+      "id": "synthetic_sku_000103",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_455",
+      "md5": "d6ea47dfd9f90b17ce2176a779bcafbe"
+    },
+    {
+      "id": "synthetic_sku_000104",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_456",
+      "md5": "b952ba00e73f67a109b02ce05496f05f"
+    },
+    {
+      "id": "synthetic_sku_000105",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_457",
+      "md5": "f0a034024bff12d314916d02bb87b392"
+    },
+    {
+      "id": "synthetic_sku_000106",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_458",
+      "md5": "07216be781763036de103baa747888d5"
+    },
+    {
+      "id": "synthetic_sku_000107",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_459",
+      "md5": "a4506a1e97a8d8b89899b79e61bfffcb"
+    },
+    {
+      "id": "synthetic_sku_000108",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_460",
+      "md5": "cc7523eb826796d0b9b51e631c1378fa"
+    },
+    {
+      "id": "synthetic_sku_000109",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_461",
+      "md5": "a09751b1c06d43d5013ea385c5f2a17c"
+    },
+    {
+      "id": "synthetic_sku_000110",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_390",
+      "md5": "c2280f84114b30a1e3f52954e72fa87d"
+    },
+    {
+      "id": "synthetic_sku_000112",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_464",
+      "md5": "8ff7110c2359289d700dffc43001b08e"
+    },
+    {
+      "id": "synthetic_sku_000113",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_465",
+      "md5": "e34a85d028db464c7deaef7c38d80dfd"
+    },
+    {
+      "id": "synthetic_sku_000115",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_467",
+      "md5": "3a7f31c1293ecabea4383cb880c6d1d9"
+    },
+    {
+      "id": "synthetic_sku_000116",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_468",
+      "md5": "eaa6ac55ef82da8be77e09d37749437f"
+    },
+    {
+      "id": "synthetic_sku_000117",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_469",
+      "md5": "8440b48a342aa8873f21b6f91f0956c6"
+    },
+    {
+      "id": "synthetic_sku_000118",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_470",
+      "md5": "77978f28e6d937f683bd48a5d7701304"
+    },
+    {
+      "id": "synthetic_sku_000119",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_471",
+      "md5": "b6563b1ca2541cb4444b51f3dbf962c6"
+    }
+  ],
+  "val": [
+    {
+      "id": "kg_cardboard_yolov5_000005",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_5",
+      "md5": "d495e3b793465134522cae5060cc47f9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000008",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_8",
+      "md5": "b19665f2c92a6272ca1d6e78071721b1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000009",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_9",
+      "md5": "4ce3bc45018054d3e3904c87f5e51846"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000010",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "d793b5de519ac501e510b9683de889ac"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000027",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_27",
+      "md5": "71b6e8eccf18593df0232383abb1ecea"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000051",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_45",
+      "md5": "762676f6f2acd36f47c68092d41120ed"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000060",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_52",
+      "md5": "735bdc3a66f798c931ccaa88ec87cfa7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000066",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_55",
+      "md5": "fe99eb97394eb6a97051d31d94b555ae"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000069",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_56",
+      "md5": "6f93428d17c9b74851e10cd656464a1e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000090",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_68",
+      "md5": "e9e294f96a23f04e46e01d1186f02043"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000091",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_68",
+      "md5": "e8825a42e12f50ede72844face3eb143"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000092",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_68",
+      "md5": "1d0a0efebebc8fc994f04a5ab65e49e9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000126",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "070324744841c78f45e5c3447c96893b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000127",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "63c2df088969d6ca4f53a320c16f0f9d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000128",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "da2290758cf9e10df6e5041bc05a2716"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000144",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_104",
+      "md5": "519fa130217967cabf51e92037225254"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000147",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_105",
+      "md5": "16f7ce86843dddb612e7e5da2a3b2a0a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000150",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_106",
+      "md5": "08051cf898a23eb22b6c9b087ca71635"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000163",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_106",
+      "md5": "2c8e7385af22f232a2f1d38327ec8214"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000164",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_106",
+      "md5": "87fbad020ca2cd99401932770b7a8ec4"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000180",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "9bcd24ad693c76b2e2b5c8d6fe38d389"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000181",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "bbde88b0af1c68b46962623a1315ca0b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000182",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "a8fb6d842cc48f83c705c78b130aba9a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000189",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "9a30b73a7d4dee2b992c1b1da1cfa37d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000191",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "2688be7933799434333f62b0674f3bdd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000201",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_133",
+      "md5": "1ec3cfc5a13637a50a8e8f526d0d5c30"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000252",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "2779310776e1243b8bbba2175c194c7b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000253",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "1d0ba36d40884499e971e91cd557ec5d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000254",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "21b46375876718bc85cf192ae73cefe9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000255",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "22337502e6c99e89f29c1fbfee75c4e7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000257",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_129",
+      "md5": "aa45889444169571ed93fe6bdfa652d6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000273",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_173",
+      "md5": "ef97b721286547ed506d8f45e0582ea8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000315",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_195",
+      "md5": "b7e4aca5aebd78c3a36bbd54f252ccfd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000317",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_195",
+      "md5": "d547017d7120808f94629c87e1ac1914"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000330",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_203",
+      "md5": "29589a81a60a610daf96f6a723577a63"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000348",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_218",
+      "md5": "8da541029d43106748c4a2237afc8c19"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000357",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_221",
+      "md5": "6b9861b30b77c2464c92ede2746bd1e0"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000358",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_221",
+      "md5": "e0e7baf1050a897b7db831daa74fb03d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000396",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_248",
+      "md5": "e31415f950e3120d39fe5b5bbb57f16b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000456",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_286",
+      "md5": "80f8088c9f2135128cc0c60c84982f2b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000459",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_289",
+      "md5": "42e2cea8156755de5db787bafc0aef66"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000460",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_289",
+      "md5": "50d245fdd82ffafdd2c9905c7cb534e8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000461",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_289",
+      "md5": "a35de5c1e2865ab21f4be5f1fe2f2336"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000462",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_291",
+      "md5": "a5e97b94dff26de6f10b8eaef0fb841f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000463",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_291",
+      "md5": "6f2666d76a63682d8dc959de45b28d91"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000486",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_305",
+      "md5": "7b28de2790e82588432b554168ef22dc"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000487",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_305",
+      "md5": "4464ce1770f659635589725be3c53dd8"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000522",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_328",
+      "md5": "b3c70fa00914a27bd5b71a4dfacbf67a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000540",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_337",
+      "md5": "ac0172d963ad8bd7a10932e34e7a7d1a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000542",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_339",
+      "md5": "00181cbe03cd66a57d90331b441f445e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000553",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_348",
+      "md5": "1a821e5a1b3f8a7f5ca712cd550bcf9a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000557",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_352",
+      "md5": "4e169b2569202fb06577d019520c31f1"
+    },
+    {
+      "id": "synthetic_sku_000000",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_353",
+      "md5": "37fcc1ebbb0e4ee1fae45bf2e0913f8b"
+    },
+    {
+      "id": "synthetic_sku_000004",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_357",
+      "md5": "07ae220a63437e1f6061c763bc176ed8"
+    },
+    {
+      "id": "synthetic_sku_000009",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_362",
+      "md5": "5a4d5d65e08aa206f7cf613b688a00e8"
+    },
+    {
+      "id": "synthetic_sku_000015",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_368",
+      "md5": "b5a7cbbd755c4076ba7aeaa3988a9ca2"
+    },
+    {
+      "id": "synthetic_sku_000017",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_370",
+      "md5": "c3abb41c80c2b7cd7a3246d3f1ad7384"
+    },
+    {
+      "id": "synthetic_sku_000018",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_371",
+      "md5": "da8055444429f8bfe11f9d23424b8266"
+    },
+    {
+      "id": "synthetic_sku_000020",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_373",
+      "md5": "50c5c338d4fbfcad760496020876cfff"
+    },
+    {
+      "id": "synthetic_sku_000031",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_384",
+      "md5": "50b1b9fef81cc0821285c4dd6a161efe"
+    },
+    {
+      "id": "synthetic_sku_000033",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_386",
+      "md5": "2498f5bdc7f3d0c681e666b2d9dcffd6"
+    },
+    {
+      "id": "synthetic_sku_000034",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_387",
+      "md5": "2a703f921b81233c6bc5b448eb320756"
+    },
+    {
+      "id": "synthetic_sku_000059",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_412",
+      "md5": "bfc0ef95cc953cb3d742be8bcb007963"
+    },
+    {
+      "id": "synthetic_sku_000066",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_419",
+      "md5": "b0bfc940f307db3a395318ebdc50fd5b"
+    },
+    {
+      "id": "synthetic_sku_000069",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_422",
+      "md5": "baa0fb795783d8adf09ae9bb2abf638e"
+    },
+    {
+      "id": "synthetic_sku_000074",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_427",
+      "md5": "ecff1b3a6fb3ee83c8f3f1791ad8e630"
+    },
+    {
+      "id": "synthetic_sku_000084",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_437",
+      "md5": "2194f319daac0c751bc23a265168fa59"
+    },
+    {
+      "id": "synthetic_sku_000093",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_446",
+      "md5": "9ea8ae44b2e76eeccf3adcf56dfb3415"
+    },
+    {
+      "id": "synthetic_sku_000114",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_466",
+      "md5": "8693002a49f903d76b21268a9080288e"
+    }
+  ],
+  "test": [
+    {
+      "id": "kg_cardboard_yolov5_000004",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_4",
+      "md5": "0ececa8d8c20364c548d7d1fada135cb"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000011",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_11",
+      "md5": "16855f6a3a4d7ae0b2e7fb134d84e063"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000017",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_17",
+      "md5": "0171b57e557e032b2b609067556a2474"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000019",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_19",
+      "md5": "6e337385ea59d31a5b3c0a24023ef8ab"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000020",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_20",
+      "md5": "b18b6afad140c08fb470ca5618b1e7c2"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000022",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_22",
+      "md5": "c615e4d717cdc02c112ae6eeffb5b726"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000028",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_28",
+      "md5": "7686ee2c321e7bf82600e0fd26239403"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000045",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_43",
+      "md5": "167691b0616e5431339505765a175441"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000093",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "f04b977888e424279f974e98b5367606"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000094",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "dfe6f2c0e7fc0b60befed5d9033c2ebb"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000095",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "88936dc63bd99bd905557a13fec0306d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000138",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_102",
+      "md5": "6d59b827d96a8ec88dab9d5740c0bb83"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000159",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "763b560d02833a4c9e01c4ea93dc0be7"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000160",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "97e83eb2cb4377bf0ef7c6d24eff5e4d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000161",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "82eb5b6722ca2cc3550006c178ae2f13"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000183",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_126",
+      "md5": "78afd55ac4e1c1aae47fb7e26262e229"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000195",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_131",
+      "md5": "93b2413270c35329083ef1c917c1d3ba"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000206",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_20",
+      "md5": "8f07150f658418b79bba9a4f5d105b6e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000207",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_126",
+      "md5": "3dce213c8b4eb652d2fe2815188ae810"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000213",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_139",
+      "md5": "52bd038bbc3fa1b9e238f6249fa3f307"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000225",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_143",
+      "md5": "766ce6c22dd401e9f6969168aab6b1d1"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000234",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_149",
+      "md5": "ea078f49cb945f9560efabc72ef5abd6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000235",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_149",
+      "md5": "54ce633b8a5492d11ca0b3d042142dab"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000236",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_149",
+      "md5": "0ed7ff59ebb991b3193884e2b82f5045"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000270",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_172",
+      "md5": "ec5640696b9254ef792403e82cd89e7f"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000300",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "564b9239b436de262f759dc05eb5d7a6"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000301",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "7f81afbfc4409adb1fe3e0085bc81c8b"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000302",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "fb1e6867719e91b575aa47aef3497972"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000303",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_189",
+      "md5": "b7cd42cf70fe4cf80fc7c93e6cea2ffd"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000318",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_196",
+      "md5": "729776752eae0e1d58a0838e12f2f140"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000360",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_223",
+      "md5": "13ab5fda192d34924273fddc292a1c88"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000361",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_223",
+      "md5": "f48287a70d39b92d4547a24cd1ca738a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000363",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_226",
+      "md5": "74a39e509f489fa8e8e2a1133a3e9e2d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000364",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_226",
+      "md5": "4bf87bfe1049dc6fae64482b3fb525e3"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000365",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_226",
+      "md5": "734be075f548892112fa15090ab3eb31"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000366",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_228",
+      "md5": "2514e10653995fccf8e5341cb9ef4847"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000368",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_228",
+      "md5": "4d47612a9af6ec81f1d6853c57c8a869"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000375",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_233",
+      "md5": "59edef8dd0b4316d46f7d3a67131ec97"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000381",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_238",
+      "md5": "f498df0bf26a46103a80097b06056632"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000383",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_238",
+      "md5": "29b1010ea9db1646f458f664d7029ab9"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000399",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_250",
+      "md5": "3df60bd878ceeeb9cd317b283fcde384"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000401",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_250",
+      "md5": "1b3fbaceff79e179bcd86a1ef3a7fb90"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000402",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "80b5a59b522eb5fbb8630a762b1a30ed"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000403",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_71",
+      "md5": "f820544894b4cba99fc7bff6c3afcd12"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000405",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_253",
+      "md5": "8c7a2d6034d2ebe8d0384abed3251bf5"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000432",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_274",
+      "md5": "1c7653bf1232533b0dc82e88fa2dfa6a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000434",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_274",
+      "md5": "f6386f377aece4384bf196f484345246"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000444",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_280",
+      "md5": "fd88de79bd8ce6aad2c46d89568ce842"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000468",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_295",
+      "md5": "f84c638e272f705ee567b49dd79cd783"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000469",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_295",
+      "md5": "2205f79485b093871076df0a7aad25ba"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000471",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_296",
+      "md5": "9f00bb6a2ecf4315dbf668c318d1814e"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000513",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_323",
+      "md5": "68e84c7ee64c909b246132da45b56726"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000531",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_333",
+      "md5": "ffa891a0c54484a4bf24802b6d846aae"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000533",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_333",
+      "md5": "b97e2995f65dac6deed8c216ad082e56"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000534",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_336",
+      "md5": "ff68828007a6f04ed396a76f2940ec25"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000535",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_336",
+      "md5": "cb5921af1272c00d857c4d6d0a1e177a"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000536",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_336",
+      "md5": "ea4502d6a87de84852d7c825923d268d"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000541",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_338",
+      "md5": "48c6487f7ae841cb6de3f7b254fb6159"
+    },
+    {
+      "id": "kg_cardboard_yolov5_000550",
+      "source": "kg_cardboard_yolov5",
+      "data_source": "public",
+      "group_id": "grp_345",
+      "md5": "b9bae0a23d8d16ceef6d97ec663202d3"
+    },
+    {
+      "id": "synthetic_sku_000003",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_356",
+      "md5": "7b1f5a8e00d42a7fc10d40f765344acd"
+    },
+    {
+      "id": "synthetic_sku_000008",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_361",
+      "md5": "47f3751b1a54d4c24d8e5aca0469c17e"
+    },
+    {
+      "id": "synthetic_sku_000032",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_385",
+      "md5": "8a49cf6a73044212d60559f799358a5e"
+    },
+    {
+      "id": "synthetic_sku_000035",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_71",
+      "md5": "2dbc753df5fa21b945b3205572a5e680"
+    },
+    {
+      "id": "synthetic_sku_000039",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_392",
+      "md5": "e32ad645cb2b5a160211f6413bd6b5d6"
+    },
+    {
+      "id": "synthetic_sku_000040",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_393",
+      "md5": "e64345840e58454f822e28cf96c0d088"
+    },
+    {
+      "id": "synthetic_sku_000043",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_396",
+      "md5": "1f7466ee5e088c2d4ca5fa0d27eeb99e"
+    },
+    {
+      "id": "synthetic_sku_000045",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_398",
+      "md5": "b8acfb7c7a50579bf48ce32fae49011c"
+    },
+    {
+      "id": "synthetic_sku_000058",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_411",
+      "md5": "6d856cdb7b0c71f302fb0c0fac4846c2"
+    },
+    {
+      "id": "synthetic_sku_000062",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_415",
+      "md5": "d4effa653ba040621235ee9940f9655f"
+    },
+    {
+      "id": "synthetic_sku_000078",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_431",
+      "md5": "ce858c980a70a9395d134bdc0e7dd5d0"
+    },
+    {
+      "id": "synthetic_sku_000081",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_434",
+      "md5": "d49d7975afcfb53cd528d5aeeadbcde5"
+    },
+    {
+      "id": "synthetic_sku_000085",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_438",
+      "md5": "102808deb57b2543f40d036db7e8d33f"
+    },
+    {
+      "id": "synthetic_sku_000091",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_392",
+      "md5": "553a94fa1c8e6326bb22664128736abe"
+    },
+    {
+      "id": "synthetic_sku_000111",
+      "source": "synthetic_sku",
+      "data_source": "synthetic",
+      "group_id": "grp_463",
+      "md5": "a2b81c5079fd70ce9cc9c9c47ff12399"
+    }
+  ]
+}
