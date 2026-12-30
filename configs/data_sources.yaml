@@ -1,0 +1,215 @@
+# Full-Auto Data Pipeline Configuration (v2)
+settings:
+  min_free_gb: 5.0
+  max_retries: 3
+  retry_backoff_base: 2.0
+  request_timeout_sec: 60
+  kaggle_max_source_gb: 1.0
+  enable_optional_barcode: false
+  auto_fill_synthetic: true
+  synthetic_det_samples: 120
+  synthetic_ocr_samples: 200
+  synthetic_packing_samples: 40
+  random_seed: 42
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  det_max_empty_bg_ratio: 0.05
+  det_min_box_px: 6
+  det_min_box_area_ratio: 0.0005
+  det_iou_dedup_threshold: 0.95
+  dedup_phash_exact_max: 4
+  dedup_phash_group_max: 8
+  packing_clean_min_blur: 40.0
+  packing_exception_min_blur: 10.0
+
+paths:
+  raw_dir: data/raw
+  kaggle_cache_dir: data/raw/_kaggle_cache
+  processed_dir: data/processed
+  datasets_dir: data/datasets
+  reports_dir: data/reports
+
+blacklist_keywords:
+  - container
+  - shipping-container
+  - intermodal
+  - iso6346
+  - iso 6346
+  - bic code
+  - vessel
+  - chassis
+
+ocr_charset: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_-./"
+ocr_max_length: 32
+
+sources:
+  # Tier 1A: Hugging Face (Zero-Auth)
+  hf_vi_legal_ocr:
+    tier: hf
+    repo_id: niits/vietnamese-legal-ocr
+    group: ocr
+    max_samples: 2000
+    domain: general_vi_doc
+    license: MIT
+    text_mode: keep_vi_diacritics
+
+  hf_sroie_text_rec:
+    tier: hf
+    repo_id: priyank-m/SROIE_2019_text_recognition
+    group: ocr
+    max_samples: 2000
+    domain: receipt_text_en
+    license: ICDAR-2019-SROIE
+    text_mode: ascii_upper
+
+  hf_voxel_invoices:
+    tier: hf
+    repo_id: Voxel51/high-quality-invoice-images-for-ocr
+    group: packing_list
+    max_samples: 400
+    domain: invoice_en
+    license: Apache-2.0
+    label_quality: verified
+    batch_filter: batch_1
+
+  hf_invoice_json:
+    tier: hf
+    repo_id: GokulRajaR/invoice-ocr-json
+    group: packing_list
+    max_samples: 300
+    domain: invoice_en
+    license: CC-BY-SA-4.0
+    label_quality: gpt_pseudo
+
+  hf_cord_v2:
+    tier: hf
+    repo_id: naver-clova-ix/cord-v2
+    group: packing_list
+    max_samples: 200
+    domain: receipt_en
+    license: CC-BY-4.0
+    label_quality: verified
+
+  hf_funsd:
+    tier: hf
+    repo_id: nielsr/funsd
+    group: packing_list
+    max_samples: 199
+    domain: form_en
+    license: FUNSD-Research
+    label_quality: verified
+
+  # Tier 1B: Kaggle Anonymous (kagglehub)
+  kg_cardboard_dc:
+    tier: kaggle
+    slug: dataclusterlabs/cardboard-object-detection
+    group: det
+    max_samples: 1500
+    target_class: 0
+    target_name: carton_box
+    license: DataClusterLabs-Research-Sample
+
+  kg_cardboard_yolov5:
+    tier: kaggle
+    slug: sakshi12345/cardboard-box-images-with-annotations-for-yolov5
+    group: det
+    max_samples: 1500
+    target_class: 0
+    target_name: carton_box
+    license: Kaggle-Public
+
+  kg_barcodes_ocr:
+    tier: kaggle
+    slug: trainingdatapro/ocr-barcodes-detection
+    group: det_optional
+    max_samples: 1500
+    target_class: 1
+    target_name: box_label
+    license: TrainingDataPro-CC-BY-NC
+
+  kg_sroie_v2:
+    tier: kaggle
+    slug: urbikn/sroie-datasetv2
+    group: packing_list
+    max_samples: null
+    domain: receipt_en
+    license: ICDAR-2019-SROIE
+    label_quality: verified
+
+  kg_mc_ocr_vi:
+    tier: kaggle
+    slug: domixi1989/vietnamese-receipts-mc-ocr-2021
+    group: packing_list
+    max_samples: null
+    domain: receipt_vi
+    license: MC-OCR-2021-Research
+    label_quality: noisy_5_10pct
+
+  # Tier 2: Roboflow Auto-SDK
+  rf_packages_conveyor:
+    tier: roboflow
+    workspace: spiderweb-labs
+    project: packages-on-conveyor
+    group: det
+    max_samples: 1500
+    target_class: 0
+    target_name: carton_box
+    class_aliases: ["box-packet", "box", "package", "carton", "parcel"]
+    license: Roboflow-Universe-Public
+
+  rf_cardboard_ps:
+    tier: roboflow
+    workspace: ps-uqsf0
+    project: cardboard-box-detection-mxqjh-yhbtc
+    group: det
+    max_samples: 1500
+    target_class: 0
+    target_name: carton_box
+    class_aliases: ["box", "cardboard", "carton"]
+    license: Roboflow-Universe-Public
+
+  rf_cardboard_harshuu:
+    tier: roboflow
+    workspace: harshuu
+    project: cardboard-box-detection-kh0qu
+    group: det
+    max_samples: 1500
+    target_class: 0
+    target_name: carton_box
+    class_aliases: ["box", "cardboard", "carton"]
+    license: Roboflow-Universe-Public
+
+  rf_shipping_label:
+    tier: roboflow
+    workspace: johnson-tseng-o0zxe
+    project: shipping-label
+    group: det
+    max_samples: null
+    target_class: 1
+    target_name: box_label
+    class_aliases: ["shipping-label", "label", "shipping_label"]
+    license: Roboflow-Universe-Public
+
+  rf_parcel_label:
+    tier: roboflow
+    workspace: yashs-workspace-ziafr
+    project: parcel-label-detection-ceumg-uba3g
+    group: det
+    max_samples: null
+    target_class: 1
+    target_name: box_label
+    class_aliases: ["parcel-label", "label", "parcel_label"]
+    license: Roboflow-Universe-Public
+
+  rf_label_hector:
+    tier: roboflow
+    workspace: hector-yanez
+    project: shipping-label-detection-8a6g7
+    group: det
+    max_samples: null
+    target_class: 1
+    target_name: box_label
+    class_aliases: ["dhl", "fedex", "ups", "label", "shipping-label"]
+    license: Roboflow-Universe-Public

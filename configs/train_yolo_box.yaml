@@ -1,0 +1,31 @@
+# YOLOv8n training config for carton_box (det_box_only)
+model_name: yolov8n.pt
+data_yaml: data/datasets/det_box_only/data.yaml
+project_dir: logs/training
+run_name: yolo_box
+export_pt: models/yolo_box.pt
+export_onnx: models/yolo_box.onnx
+
+# Hyperparameters (auto-adjusted on CPU smoke mode via CLI)
+epochs: 50
+smoke_epochs: 3
+imgsz: 640
+smoke_imgsz: 416
+batch: 16
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+cos_lr: true
+patience: 15
+seed: 42
+
+# Loss weights
+box: 7.5
+cls: 0.5
+dfl: 1.5
+
+# Augmentations
+degrees: 15.0
+mosaic: 0.5
+hsv_v: 0.3
+fliplr: 0.5

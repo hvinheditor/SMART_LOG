@@ -1,0 +1,23 @@
+# CRNN + CTC Loss training config
+dataset_dir: data/datasets/ocr_dataset
+charset_path: data/datasets/ocr_dataset/charset.txt
+train_tsv: data/datasets/ocr_dataset/labels_train.tsv
+val_tsv: data/datasets/ocr_dataset/labels_val.tsv
+test_tsv: data/datasets/ocr_dataset/labels_test.tsv
+
+log_dir: logs/training/crnn_ocr
+export_pt: models/best_crnn.pt
+export_onnx: models/best_crnn.onnx
+
+img_height: 32
+max_width: 256
+batch_size: 32
+cpu_batch_size: 16
+epochs: 40
+smoke_epochs: 5
+lr: 0.001
+weight_decay: 0.0001
+grad_clip_norm: 5.0
+patience: 10
+seed: 42
+num_workers: 0
