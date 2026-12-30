@@ -1,0 +1,20 @@
+[
+  "tests/test_data_pipeline.py::test_dt01_image_quality_filters",
+  "tests/test_data_pipeline.py::test_dt02_blacklist_container",
+  "tests/test_data_pipeline.py::test_dt03_bbox_cleaning",
+  "tests/test_data_pipeline.py::test_dt04_empty_background_cap",
+  "tests/test_data_pipeline.py::test_dt05_ocr_normalization",
+  "tests/test_data_pipeline.py::test_dt06_packing_list_routing",
+  "tests/test_data_pipeline.py::test_dt07_dedup_md5_and_phash",
+  "tests/test_data_pipeline.py::test_dt08_group_safe_split_zero_leakage",
+  "tests/test_data_pipeline.py::test_dt09_det_three_dataset_exports",
+  "tests/test_data_pipeline.py::test_dt10_disk_space_guard",
+  "tests/test_data_pipeline.py::test_dt11_kagglehub_auth_fallback",
+  "tests/test_data_pipeline.py::test_dt12_idempotent_download_cache",
+  "tests/test_training.py::test_tr01_detection_losses",
+  "tests/test_training.py::test_tr02_ctc_loss_and_codec",
+  "tests/test_training.py::test_tr03_ocr_dataset_and_collate",
+  "tests/test_training.py::test_tr04_crnn_overfit_single_batch",
+  "tests/test_training.py::test_tr05_crnn_checkpoint_inference",
+  "tests/test_training.py::test_tr06_outputs_and_scope_check"
+]

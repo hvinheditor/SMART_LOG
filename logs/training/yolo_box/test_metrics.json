@@ -1,0 +1,27 @@
+{
+  "run_name": "yolo_box",
+  "data_yaml": "data/datasets/det_box_only/data.yaml",
+  "data_source": "public+synthetic (see data/reports/dataset_report.md)",
+  "device": "cuda",
+  "epochs_run": 50,
+  "imgsz": 640,
+  "best_val": {
+    "train/box_loss": 0.7294,
+    "train/cls_loss": 0.45548,
+    "train/dfl_loss": 1.05367,
+    "val/box_loss": 0.97437,
+    "val/cls_loss": 0.65729,
+    "val/dfl_loss": 1.25174,
+    "metrics/precision(B)": 0.88722,
+    "metrics/recall(B)": 0.81205,
+    "metrics/mAP50(B)": 0.90617,
+    "metrics/mAP50-95(B)": 0.64614
+  },
+  "test": {
+    "mAP50": 0.93685,
+    "mAP50-95": 0.64532,
+    "precision": 0.89621,
+    "recall": 0.87108
+  },
+  "weights_path": "models/yolo_box.pt"
+}

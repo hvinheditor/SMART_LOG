@@ -1,0 +1,33 @@
+{
+  "model": "CRNN",
+  "num_classes": 41,
+  "parameters": 8726313,
+  "img_height": 32,
+  "max_width": 256,
+  "time_steps_T": 63,
+  "device": "cuda",
+  "epochs_run": 40,
+  "data_source": "public (hf_sroie_text_rec) + synthetic (synthetic_sku) \u2014 domain note: receipt text + SKU codes",
+  "filtered_too_long": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+  },
+  "best_val": {
+    "cer_pct": 11.957,
+    "ctc_loss": 0.33806
+  },
+  "test": {
+    "ctc_loss": 0.28339,
+    "cer_pct": 12.23,
+    "exact_acc_pct": 62.879,
+    "by_source": {
+      "hf_sroie_text_rec": {
+        "count": 264,
+        "cer_pct": 12.23,
+        "exact_acc_pct": 62.88
+      }
+    }
+  },
+  "weights_path": "models/best_crnn.pt"
+}
