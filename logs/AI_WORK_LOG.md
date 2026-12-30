@@ -59,3 +59,12 @@ Nhật ký đối chiếu tự động các phiên làm việc (theo giờ đị
   - `crnn_ocr` (40 ep, `cuda`): Test **`CTC Loss=0.28339`**, **`CER=12.23%`**, **`Exact Acc=62.879%`**
   - `best_crnn.onnx` verified via `onnxruntime`: `max_abs_diff = 7.63e-06`
   - `pytest -v tests/test_training.py`: **`6/6 PASSED`**.
+
+---
+
+## Session 04 — Đẩy toàn bộ code lên Git
+- **Bắt đầu:** `2026-12-31 00:02 +07:00`
+- **Hoàn tất:** `2026-12-31 00:03 +07:00`
+- **Trạng thái:** `DONE`
+- **Mục tiêu:** Kiểm tra trạng thái Git, commit nhật ký cập nhật và push toàn bộ nhánh `main` lên `origin/main` (`https://github.com/hvinheditor/SMART_LOG.git`).
+- **File chính:** `logs/AI_WORK_LOG.md` (toàn bộ `src/`, `configs/`, `models/`, `notebooks/`, `tests/` đã được track sẵn trên `main`).
