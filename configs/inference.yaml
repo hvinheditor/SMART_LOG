@@ -1,0 +1,26 @@
+# Inference, Tracking, Counting & Reconciliation Config
+models:
+  yolo_box: models/yolo_box.pt
+  yolo_label: models/yolo_label.pt
+  crnn_onnx: models/best_crnn.onnx
+  crnn_pt: models/best_crnn.pt
+  charset_path: data/datasets/ocr_dataset/charset.txt
+
+tracking:
+  tracker_cfg: bytetrack.yaml
+  box_conf: 0.35
+  label_conf: 0.35
+  iou_thresh: 0.45
+  imgsz: 640
+  y_line_ratio: 0.55
+
+ocr:
+  img_height: 32
+  max_width: 256
+
+document:
+  min_blur_score: 40.0
+
+reconciliation:
+  fuzzy_sku_threshold: 0.80
+  output_dir: logs/reconciliation

@@ -68,3 +68,31 @@ Nhật ký đối chiếu tự động các phiên làm việc (theo giờ đị
 - **Trạng thái:** `DONE`
 - **Mục tiêu:** Kiểm tra trạng thái Git, commit nhật ký cập nhật và push toàn bộ nhánh `main` lên `origin/main` (`https://github.com/hvinheditor/SMART_LOG.git`).
 - **File chính:** `logs/AI_WORK_LOG.md` (toàn bộ `src/`, `configs/`, `models/`, `notebooks/`, `tests/` đã được track sẵn trên `main`).
+
+---
+
+## Session 05 — Triển khai Đọc chứng từ, Tracking (ByteTrack), Kiểm đếm & Đối soát
+- **Bắt đầu:** `2027-01-02 21:50 +07:00`
+- **Hoàn tất:** `2027-01-02 21:54 +07:00`
+- **Trạng thái:** `DONE`
+- **Mục tiêu:** Đẩy 2 commit tồn đọng lên `origin/main`, sau đó triển khai `src/inference/` (`document_reader.py`, `conveyor_tracker.py`, `reconciler.py`, `run_inference.py`), viết `tests/test_inference.py` và chạy kiểm thử end-to-end.
+- **File chính:**
+  - `configs/inference.yaml`, `requirements.txt` (thêm `lap>=0.5.12`)
+  - `src/inference/{__init__,document_reader,conveyor_tracker,reconciler,run_inference}.py`
+  - `tests/test_inference.py`
+- **Kiểm chứng & Số liệu thật:**
+  - `git push origin main`: thành công (`8b92490fa..2058c45b9 main -> main`).
+  - `pytest -v tests/test_inference.py`: **`6/6 PASSED`** (`IN-01` .. `IN-06`, đã kiểm thử RapidOCR, CRNN ONNX, ByteTrack + `y_line` trên video, Reconciler và CLI end-to-end).
+
+---
+
+## Session 06 — Tổng kết & Đẩy mã nguồn Inference/Tracking/Reconciliation lên Git
+- **Bắt đầu:** `2027-01-02 21:55 +07:00`
+- **Hoàn tất:** `2027-01-02 21:56 +07:00`
+- **Trạng thái:** `DONE`
+- **Mục tiêu:** Ghi nhận toàn bộ code Đọc chứng từ, Tracking (ByteTrack), Kiểm đếm & Đối soát (`src/inference/`, `configs/inference.yaml`, `tests/test_inference.py`) và đẩy lên `origin/main`.
+- **File chính:**
+  - `configs/inference.yaml`, `requirements.txt`
+  - `src/inference/{__init__,document_reader,conveyor_tracker,reconciler,run_inference}.py`
+  - `tests/test_inference.py`, `logs/AI_WORK_LOG.md`
+- **Kiểm chứng:** `pytest -v tests/test_inference.py` (`6/6 PASSED`), đã sẵn sàng chạy CLI end-to-end.
